@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>十四圈 · 纵置四缸后驱轿车</title>
+<link rel="stylesheet" href="book.css">
+<body>
+<aside>
+<header><div class="badge">14</div><div><h1>十四圈</h1><small>2.0 S　/　1982</small></div></header>
+<nav>
+<a href="#plate/Front">01　整车图册</a><a href="#live/train">02　可动剖面</a>
+<a href="#film/Chain">03　机械与路试</a><a href="#files">04　工程与验证</a>
+</nav>
+<div class="extra" id="list"></div>
+<footer>原创车型　·　前置后驱<br>直列四缸　/　四挡手动</footer>
+</aside>
+<main>
+<div id="top"><div><span id="eyebrow"></span><h2 id="title"></h2></div><div id="actions"></div></div>
+<article id="body">
+<div class="paper">
+<div class="stage">
+<img id="photo" alt="">
+<video hidden controls muted playsinline loop id="clip"></video>
+<canvas id="space" hidden aria-label="车辆实时三维视图"></canvas>
+<div id="notice" role="status" hidden>正在读入车身与传动部件…</div>
+</div>
+<div id="timeline" hidden>
+<button id="play" class="solid">播放</button>
+<button id="previous" aria-label="上一帧">−1</button>
+<input type="range" id="cursor" min="0" max="864" step="1" value="0" aria-label="动画帧">
+<button id="next" aria-label="下一帧">+1</button>
+<output id="frame">000</output>
+<button id="speed">1 ×</button>
+</div>
+<div id="notes"></div>
+</div>
+<section id="info"></section>
+</article>
+<section id="files" hidden></section>
+</main>
+<script src="meters.js"></script><script src="viewer.js"></script><script src="desk.js"></script>
+</body></html>
